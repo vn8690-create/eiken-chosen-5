@@ -1,0 +1,95 @@
+:root {
+  font-family: Inter, ui-rounded, "Nunito", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2937;
+  background: #fffaf0;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(circle at top, #fff4c8, #fffaf0 42%); }
+button { font: inherit; cursor: pointer; }
+
+.app-shell { width: min(1080px, calc(100% - 28px)); margin: 0 auto; padding: 18px 0 64px; }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 22px; }
+.brand { border: 0; background: transparent; font-size: 1.35rem; font-weight: 900; color: #553c9a; }
+.language-switch { display: flex; gap: 6px; background: #fff; padding: 5px; border-radius: 999px; box-shadow: 0 8px 24px #633c1012; }
+.language-switch button, .role-switch button, .translation-toggle, .back, .line-actions button, .chip { border: 0; border-radius: 999px; background: #f3f4f6; padding: 9px 13px; font-weight: 800; color: #4b5563; }
+.language-switch button.active, .role-switch button.active, .chip.active { background: #6c63ff; color: #fff; }
+
+.card { background: #fff; border: 2px solid #ffffff; border-radius: 28px; box-shadow: 0 14px 40px #5d431516; }
+.hero { display: grid; grid-template-columns: 1.4fr .6fr; gap: 24px; padding: 34px; align-items: center; overflow: hidden; }
+.hero h1 { margin: 7px 0 12px; font-size: clamp(2rem, 5vw, 4rem); line-height: .98; color: #342f78; }
+.hero p { max-width: 680px; line-height: 1.7; color: #667085; font-size: 1.05rem; }
+.eyebrow { color: #ff7a59; font-weight: 900; letter-spacing: .12em; font-size: .76rem; }
+.mascot { font-size: clamp(5rem, 12vw, 9rem); text-align: center; transform: rotate(5deg); }
+.primary { border: 0; border-radius: 18px; background: #6c63ff; color: #fff; padding: 14px 20px; font-weight: 900; box-shadow: 0 10px 24px #6c63ff42; }
+
+h2 { margin: 30px 0 14px; color: #3a356d; }
+.world-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.world-card { border: 0; border-radius: 24px; min-height: 170px; padding: 18px; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; text-align: left; box-shadow: inset 0 0 0 2px #ffffff6b, 0 12px 25px #4f461514; transition: transform .2s ease; }
+.world-card:hover { transform: translateY(-4px) rotate(-1deg); }
+.world-card strong { font-size: 1.1rem; }
+.world-card small, .mission-card small, .skill-card span { margin-top: 5px; color: #5d6470; }
+.world-emoji { font-size: 3.4rem; margin-bottom: auto; }
+.skill-grid { margin-top: 18px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.skill-card { background: #fff; border-radius: 20px; padding: 18px; display: grid; gap: 5px; font-size: 1.5rem; box-shadow: 0 10px 25px #57471710; }
+.skill-card strong { font-size: 1rem; }
+.skill-card span { font-size: .84rem; }
+
+.back { margin-bottom: 14px; background: #fff; }
+.world-banner { border-radius: 30px; padding: 28px; display: flex; align-items: center; gap: 20px; }
+.world-banner > span { font-size: 5rem; }
+.world-banner small { font-weight: 900; letter-spacing: .14em; opacity: .65; }
+.world-banner h1 { margin: 3px 0 0; font-size: 2.4rem; }
+.mission-list { display: grid; gap: 12px; }
+.mission-card { border: 0; width: 100%; background: #fff; border-radius: 22px; padding: 18px; display: grid; grid-template-columns: auto 1fr auto; gap: 15px; align-items: center; text-align: left; box-shadow: 0 10px 26px #5d431512; }
+.mission-card > span { font-size: 2.6rem; }
+.mission-card div { display: grid; }
+
+.mission-head { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 15px; }
+.mission-head > div { display: flex; align-items: center; gap: 12px; }
+.mission-head h1 { margin: 0; color: #352f77; }
+.big-emoji { font-size: 3.2rem; }
+.role-switch, .word-mixer { padding: 14px 16px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap; margin-bottom: 12px; }
+.role-switch > span { font-weight: 900; margin-right: 4px; }
+.word-mixer { display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.dialogue { padding: 20px; }
+.line { display: flex; gap: 12px; margin: 14px 0; align-items: flex-end; }
+.line.child { flex-direction: row-reverse; }
+.avatar { width: 48px; height: 48px; border-radius: 16px; background: #f5f3ff; display: grid; place-items: center; font-size: 1.6rem; flex: 0 0 auto; }
+.bubble { max-width: min(680px, 80%); background: #f5f7ff; padding: 14px 16px; border-radius: 20px 20px 20px 6px; }
+.child .bubble { background: #fff2c7; border-radius: 20px 20px 6px 20px; }
+.bubble small { font-size: .68rem; font-weight: 900; letter-spacing: .1em; color: #8a85a8; }
+.bubble p { margin: 5px 0; font-size: 1.2rem; font-weight: 900; }
+.bubble span { display: block; color: #667085; margin-bottom: 9px; }
+.line-actions { display: flex; gap: 7px; }
+.line-actions button { padding: 7px 10px; background: #fff; }
+.score-card { margin-top: 14px; padding: 18px; display: grid; grid-template-columns: auto 1fr auto; gap: 15px; align-items: center; }
+.score-face { font-size: 3rem; }
+.score-card h2 { margin: 3px 0; }
+.score-card p { margin: 0; color: #667085; }
+.stars { font-size: 1.5rem; }
+.bottom-action { margin-top: 18px; text-align: center; }
+
+@media (max-width: 860px) {
+  .world-grid { grid-template-columns: repeat(2, 1fr); }
+  .skill-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { grid-template-columns: 1fr; }
+  .mascot { display: none; }
+}
+
+@media (max-width: 520px) {
+  .app-shell { width: min(100% - 18px, 1080px); }
+  .topbar { align-items: flex-start; }
+  .brand { font-size: 1.15rem; }
+  .world-grid, .skill-grid { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .world-card { min-height: 145px; padding: 14px; }
+  .world-emoji { font-size: 2.8rem; }
+  .hero { padding: 22px; border-radius: 22px; }
+  .hero h1 { font-size: 2.35rem; }
+  .mission-head { align-items: flex-start; flex-direction: column; }
+  .bubble { max-width: 85%; }
+  .score-card { grid-template-columns: auto 1fr; }
+  .stars { grid-column: 2; }
+}
